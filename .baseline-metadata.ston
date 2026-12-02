@@ -1,7 +1,7 @@
 {
 	"repositories" : {
-		"github://feenkcom/gt4lsp/src" : "v0.7.282",
-		"github://feenkcom/gt4pharo/src" : "v0.7.387",
+		"github://feenkcom/gt4lsp/src" : "v0.7.283",
+		"github://feenkcom/gt4pharo/src" : "v0.7.388",
 		"github://j-brant/SmaCC/src" : "938a566719bbd53ab314a1d973b9f7fb1931fd9c"
 	}
 }
