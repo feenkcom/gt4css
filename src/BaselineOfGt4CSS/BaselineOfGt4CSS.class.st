@@ -10,10 +10,10 @@ BaselineOfGt4CSS >> baseline: spec [
 	spec for: #'common' do: [
 		spec
 			baseline: 'GToolkit4LSP' with: [
-				spec repository: 'github://feenkcom/gt4lsp:v0.7.329/src' ].
+				spec repository: 'github://feenkcom/gt4lsp:v0.7.330/src' ].
 		spec
 			baseline: 'GToolkit4Pharo' with: [
-				spec repository: 'github://feenkcom/gt4pharo:v0.7.440/src' ].
+				spec repository: 'github://feenkcom/gt4pharo:v0.7.441/src' ].
 		spec
 			baseline: 'CSSParser' with: [
 				spec repository: 'github://j-brant/SmaCC:f25ae5c14457a74253c0563362a2aa3dda7f4fb3/src' ].
